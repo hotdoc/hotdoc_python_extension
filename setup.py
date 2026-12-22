@@ -40,7 +40,7 @@ setup(
     },
     entry_points = {'hotdoc.extensions': 'get_extension_classes = hotdoc_python_extension.python_extension:get_extension_classes'},
     install_requires = [
-        'docutils==0.12',
+        'docutils==0.23.1',
         'pypandoc==1.1.3',
         'jedi==0.9.0',
         'six',
